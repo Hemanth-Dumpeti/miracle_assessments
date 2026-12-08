@@ -1,0 +1,11 @@
+ticket_id,requester,issue,category,status
+HD-001,Emily Carter,Wi-Fi not connecting,Network,Open
+HD-002,John Smith,Laptop not starting,Hardware,Resolved
+HD-003,David Miller,Software installation,Software,In Progress
+HD-004,Sarah Wilson,Password reset,Access,Open
+HD-005,Michael Brown,Printer not working,Hardware,Closed
+HD-006,Olivia Davis,Internet connection slow,Network,In Progress
+HD-007,James Wilson,Unable to access email,Access,Open
+HD-008,Sophia Taylor,Application crashing,Software,Resolved
+HD-009,Robert Anderson,Keyboard not working,Hardware,Closed
+HD-010,Emma Thomas,VPN connection failed,Network,Open

@@ -1,0 +1,72 @@
+[
+    {
+        "ticket_id": "HD-001",
+        "requester": "Emily Carter",
+        "issue": "Wi-Fi not connecting",
+        "category": "Network",
+        "status": "Open"
+    },
+    {
+        "ticket_id": "HD-002",
+        "requester": "John Smith",
+        "issue": "Laptop not starting",
+        "category": "Hardware",
+        "status": "Resolved"
+    },
+    {
+        "ticket_id": "HD-003",
+        "requester": "David Miller",
+        "issue": "Software installation",
+        "category": "Software",
+        "status": "In Progress"
+    },
+    {
+        "ticket_id": "HD-004",
+        "requester": "Sarah Wilson",
+        "issue": "Password reset",
+        "category": "Access",
+        "status": "Open"
+    },
+    {
+        "ticket_id": "HD-005",
+        "requester": "Michael Brown",
+        "issue": "Printer not working",
+        "category": "Hardware",
+        "status": "Closed"
+    },
+    {
+        "ticket_id": "HD-006",
+        "requester": "Olivia Davis",
+        "issue": "Internet connection slow",
+        "category": "Network",
+        "status": "In Progress"
+    },
+    {
+        "ticket_id": "HD-007",
+        "requester": "James Wilson",
+        "issue": "Unable to access email",
+        "category": "Access",
+        "status": "Open"
+    },
+    {
+        "ticket_id": "HD-008",
+        "requester": "Sophia Taylor",
+        "issue": "Application crashing",
+        "category": "Software",
+        "status": "Resolved"
+    },
+    {
+        "ticket_id": "HD-009",
+        "requester": "Robert Anderson",
+        "issue": "Keyboard not working",
+        "category": "Hardware",
+        "status": "Closed"
+    },
+    {
+        "ticket_id": "HD-010",
+        "requester": "Emma Thomas",
+        "issue": "VPN connection failed",
+        "category": "Network",
+        "status": "Open"
+    }
+]
