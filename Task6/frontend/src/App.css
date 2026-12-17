@@ -1,0 +1,259 @@
+
+/* CSS Variables */
+:root {
+    --bg: #f6f7f9;
+    --surface: #ffffff;
+    --text: #1a1d23;
+    --muted: #667085;
+    --border: #e4e7ec;
+    --accent: #2563eb;
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #0f1115;
+        --surface: #181b21;
+        --text: #eceef2;
+        --muted: #9aa3b2;
+        --border: #2a2f38;
+        --accent: #5b8cff;
+    }
+}
+
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Main Application */
+.app {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+/* Headings */
+h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+h2 {
+    font-size: 18px;
+    margin: 0 0 12px;
+}
+
+/* Subtitle */
+.subtitle {
+    color: var(--muted);
+    margin: 2px 0 18px;
+}
+
+/* Card Container */
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 24px;
+}
+
+/* Horizontal Scroll */
+.scroll {
+    overflow-x: auto;
+    padding: 0;
+}
+
+/* Grid Layout */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+/* Form Labels */
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* Input, Select and Button Font */
+input,
+select,
+button {
+    font: inherit;
+    color: var(--text);
+}
+
+/* Input and Select Styling */
+input,
+select {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 10px;
+}
+
+/* Input Focus Effect */
+input:focus,
+select:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: -1px;
+}
+
+/* Error Message */
+.err {
+    color: #dc2626;
+    font-size: 12px;
+}
+
+/* Flex Row */
+.row {
+    display: flex;
+    gap: 8px;
+}
+
+/* Button Styling */
+.btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    border-radius: 8px;
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+/* Primary Button */
+.btn.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+}
+
+/* Small Button */
+.btn.sm {
+    padding: 4px 10px;
+    font-size: 13px;
+}
+
+/* Disabled Button */
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Link Button */
+.link {
+    background: none;
+    border: 0;
+    color: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+    padding: 0;
+}
+
+/* Notification Banner */
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    color: #ffffff;
+}
+
+/* Success Banner */
+.banner.success {
+    background: #15803d;
+}
+
+/* Error Banner */
+.banner.error {
+    background: #b91c1c;
+}
+
+/* Banner Close Button */
+.banner .link {
+    text-decoration: none;
+    font-size: 20px;
+    line-height: 1;
+}
+
+/* Loading and Empty States */
+.state {
+    padding: 32px 16px;
+    text-align: center;
+    color: var(--muted);
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 640px;
+}
+
+/* Table Headers and Cells */
+th,
+td {
+    text-align: left;
+    padding: 11px 14px;
+    border-bottom: 1px solid var(--border);
+}
+
+/* Table Header */
+th {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+}
+
+/* Remove Border from Last Row */
+tr:last-child td {
+    border-bottom: 0;
+}
+
+/* Currently Editing Row */
+tr.editing {
+    background: rgba(37, 99, 235, 0.1);
+}
+
+/* Status Badge */
+.badge {
+    font-size: 12px;
+    padding: 2px 9px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+}
+
+/* Open Status */
+.badge.open {
+    color: #b45309;
+    border-color: #b45309;
+}
+
+/* In Progress Status */
+.badge.in-progress {
+    color: #2563eb;
+    border-color: #2563eb;
+}
+
+/* Resolved Status */
+.badge.resolved {
+    color: #15803d;
+    border-color: #15803d;
+}
