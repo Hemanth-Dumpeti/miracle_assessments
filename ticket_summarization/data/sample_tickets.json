@@ -1,0 +1,28 @@
+
+[
+    {
+        "ticket_id": "HD-001",
+        "requester": "Tywin gold",
+        "description": "My Wi-Fi is not connecting to my laptop. I tried restarting my laptop, but the issue continues."
+    },
+    {
+        "ticket_id": "HD-002",
+        "requester": "John Snow",
+        "description": "My laptop is running very slowly. Applications take a long time to open. The problem started yesterday. I restarted my laptop, but the issue is still happening."
+    },
+    {
+        "ticket_id": "HD-003",
+        "requester": "David Miller",
+        "description": "Printer is not working."
+    },
+    {
+        "ticket_id": "HD-004",
+        "requester": "Bard pitt",
+        "description": ""
+    },
+    {
+        "ticket_id": "HD-005",
+        "requester": "Michael Brown",
+        "description": "Unable to access the company application. Login fails repeatedly."
+    }
+]

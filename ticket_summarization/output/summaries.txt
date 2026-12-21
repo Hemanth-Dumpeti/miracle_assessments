@@ -1,0 +1,20 @@
+Ticket ID: HD-001
+Requester: Tywin gold
+Summary: My Wi-Fi is not connecting to my laptop. I tried restarting my laptop, but the issue continues.
+----------------------------------------
+Ticket ID: HD-002
+Requester: John Snow
+Summary: Applications take a long time to open. I restarted my laptop, but the issue is still happening.
+----------------------------------------
+Ticket ID: HD-003
+Requester: David Miller
+Summary: Printer is not working.
+----------------------------------------
+Ticket ID: HD-004
+Requester: Bard pitt
+Summary: No issue description provided.
+----------------------------------------
+Ticket ID: HD-005
+Requester: Michael Brown
+Summary: Unable to access the company application. Login fails repeatedly.
+----------------------------------------
